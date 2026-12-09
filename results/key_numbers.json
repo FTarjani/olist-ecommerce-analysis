@@ -1,0 +1,14 @@
+{
+  "source": "Olist public dataset",
+  "revenue_brl": 13494400.74,
+  "orders": 98199,
+  "aov_brl": 137.418922188617,
+  "assessed_deliveries": 96470,
+  "on_time_pct": 93.22690992018245,
+  "avg_review": 4.086386346822333,
+  "customers": 94983,
+  "repeat_customer_pct": 3.0394912773864795,
+  "dq_failed": 13,
+  "dq_checks": 25,
+  "reconciliation_pass": true
+}
